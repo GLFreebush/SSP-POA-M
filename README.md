@@ -35,13 +35,21 @@ The scenario does not assume that unauthorized access has occurred.
 5. Record corrective actions and supporting documentation.
 6. Verify remediation before recommending closure.
 
-## Planned Deliverables
 
-- Simulated System Security Plan summary
-- Security-control assessment
-- POA&M tracking register
-- Remediation evidence and closure criteria
-- Final risk assessment summary
+## Project Deliverables
+
+### 1. Security Control Assessment
+[View Access Control Assessment](access-control-assessment.md)
+
+A simulated NIST SP 800-53 assessment examining former employees' active system accounts, relevant security controls, evidence requirements, risk uncertainty, and recommended corrective actions.
+
+### 2. Plan of Action & Milestones (POA&M)
+[View POA&M Register](poam-register.md)
+
+A structured remediation register documenting the identified deficiency, assigned responsibilities, corrective actions, milestones, monitoring requirements, and evidence needed for closure.
+
+**Project status:** Simulated assessment and initial POA&M register completed. Remediation remains proposed; no real-world corrective actions were performed.
+
 
 ## Methodology
 
